@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KizunaT - Contato</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="icon" type="image/png" href="imagens/icon.png">
+    <link rel="stylesheet" type="text/css" href="css_archive/5.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-language"></i>
+                    KizunaT
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="quemsomos.html"><i class="fas fa-users"></i> Quem Somos</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-globe-americas"></i> Idiomas</a>
+                        <div class="dropdown-content">
+                            <a href="ingles.html"><i class="fas fa-flag-usa"></i> Inglês</a>
+                            <a href="japones.html"><i class="fas fa-flag-jp"></i> Japonês</a>
+                        </div>
+                    </li>
+                    <li><a href="contato.html" class="active"><i class="fas fa-envelope"></i> Contato</a></li>
+                </ul>
+                <div class="menu-toggle">☰</div>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="hero">
+                <div class="hero-badge">
+                    <i class="fas fa-comments"></i> ENTRE EM CONTATO
+                </div>
+                <h1>FALE CONOSCO</h1>
+                <p>Estamos aqui para ajudar! Preencha o formulário abaixo e entraremos em contato o mais breve possível.</p>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome <span class="required">*</span></label>
+                        <input type="text" id="name" class="form-control" placeholder="Seu nome completo">
+                        <div class="error-message" id="nameError">Por favor, insira seu nome</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail <span class="required">*</span></label>
+                        <input type="email" id="email" class="form-control" placeholder="seu.email@exemplo.com">
+                        <div class="error-message" id="emailError">Por favor, insira um e-mail válido</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Telefone <span class="required">*</span></label>
+                        <input type="tel" id="phone" class="form-control" placeholder="(00) 00000-0000">
+                        <div class="error-message" id="phoneError">Por favor, insira um telefone válido</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="rating">Avaliação <span class="required">*</span></label>
+                        <div class="rating-container">
+                            <div class="stars">
+                                <input type="radio" id="star5" name="rating" value="5">
+                                <label for="star5">&#9733;</label>
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4">&#9733;</label>
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3">&#9733;</label>
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2">&#9733;</label>
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1">&#9733;</label>
+                            </div>
+                            <div class="rating-value" id="ratingValue">Selecione uma avaliação</div>
+                        </div>
+                        <div class="error-message" id="ratingError">Por favor, selecione uma avaliação</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="observations">Observações</label>
+                        <textarea id="observations" class="form-control" placeholder="Deixe suas observações, comentários ou sugestões..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> ENVIAR MENSAGEM
+                    </button>
+                    
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> Mensagem enviada com sucesso! Obrigado pelo seu contato.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KizunaT</h3>
+                    <p>Unindo o aprendizado de idiomas com a paixão pela cultura oriental, especialmente animes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="quemsomos.html"><i class="fas fa-chevron-right"></i> Quem Somos</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Idiomas Oferecidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="ingles.html"><i class="fas fa-chevron-right"></i> Inglês</a></li>
+                        <li><a href="japones.html"><i class="fas fa-chevron-right"></i> Japonês</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="text-center">Matheus Rodrigues de Amorim 2025 &copy; Todos os direitos reservados</p>
+                <p class="text-center">Trabalho acadêmico sem fins lucrativos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu responsivo
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Dropdown responsivo
+        const dropdowns = document.querySelectorAll('.dropdown');
+        
+        dropdowns.forEach(dropdown => {
+            dropdown.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    this.classList.toggle('active');
+                }
+            });
+        });
+        
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    document.querySelector('.nav-links').classList.remove('active');
+                }
+            });
+        });
+
+        // Sistema de avaliação com estrelas
+        const stars = document.querySelectorAll('.stars input');
+        const ratingValue = document.getElementById('ratingValue');
+        
+        stars.forEach(star => {
+            star.addEventListener('change', function() {
+                const value = this.value;
+                let text = '';
+                
+                switch(value) {
+                    case '1':
+                        text = 'Péssimo';
+                        break;
+                    case '2':
+                        text = 'Ruim';
+                        break;
+                    case '3':
+                        text = 'Regular';
+                        break;
+                    case '4':
+                        text = 'Bom';
+                        break;
+                    case '5':
+                        text = 'Excelente';
+                        break;
+                    default:
+                        text = 'Selecione uma avaliação';
+                }
+                
+                ratingValue.textContent = text;
+            });
+        });
+
+        // Validação do formulário
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            
+            // Validação do nome
+            const name = document.getElementById('name');
+            const nameError = document.getElementById('nameError');
+            
+            if (name.value.trim() === '') {
+                name.classList.add('error');
+                name.classList.remove('success');
+                nameError.style.display = 'block';
+                isValid = false;
+            } else {
+                name.classList.remove('error');
+                name.classList.add('success');
+                nameError.style.display = 'none';
+            }
+            
+            // Validação do e-mail
+            const email = document.getElementById('email');
+            const emailError = document.getElementById('emailError');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            
+            if (!emailRegex.test(email.value.trim())) {
+                email.classList.add('error');
+                email.classList.remove('success');
+                emailError.style.display = 'block';
+                isValid = false;
+            } else {
+                email.classList.remove('error');
+                email.classList.add('success');
+                emailError.style.display = 'none';
+            }
+            
+            // Validação do telefone
+            const phone = document.getElementById('phone');
+            const phoneError = document.getElementById('phoneError');
+            const phoneRegex = /^\(?\d{2}\)?[\s-]?\d{4,5}-?\d{4}$/;
+            
+            if (!phoneRegex.test(phone.value.trim())) {
+                phone.classList.add('error');
+                phone.classList.remove('success');
+                phoneError.style.display = 'block';
+                isValid = false;
+            } else {
+                phone.classList.remove('error');
+                phone.classList.add('success');
+                phoneError.style.display = 'none';
+            }
+            
+            // Validação da avaliação
+            const rating = document.querySelector('input[name="rating"]:checked');
+            const ratingError = document.getElementById('ratingError');
+            
+            if (!rating) {
+                ratingError.style.display = 'block';
+                isValid = false;
+            } else {
+                ratingError.style.display = 'none';
+            }
+            
+            // Se o formulário for válido, exibe mensagem de sucesso
+            if (isValid) {
+                document.getElementById('successMessage').style.display = 'block';
+                contactForm.reset();
+                ratingValue.textContent = 'Selecione uma avaliação';
+                
+                // Remove as classes de sucesso após 3 segundos
+                setTimeout(() => {
+                    document.querySelectorAll('.form-control').forEach(input => {
+                        input.classList.remove('success');
+                    });
+                    document.getElementById('successMessage').style.display = 'none';
+                }, 3000);
+            }
+        });
+
+        // Máscara para telefone
+        const phoneInput = document.getElementById('phone');
+        
+        phoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            
+            if (value.length > 11) {
+                value = value.substring(0, 11);
+            }
+            
+            if (value.length <= 10) {
+                value = value.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+            } else {
+                value = value.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+            }
+            
+            e.target.value = value;
+        });
+    </script>
+</body>
+</html>

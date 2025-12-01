@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KizunaT - Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="icon" type="image/png" href="imagens/icon.png">
+    <link rel="stylesheet" type="text/css" href="css_archive/1.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-language"></i>
+                    KizunaT
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="quemsomos.html"><i class="fas fa-users"></i> Quem Somos</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-globe-americas"></i> Idiomas</a>
+                        <div class="dropdown-content">
+                            <a href="ingles.html"><i class="fas fa-flag-usa"></i> Inglês</a>
+                            <a href="japones.html"><i class="fas fa-flag-jp"></i> Japonês</a>
+                        </div>
+                    </li>
+                    <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+                </ul>
+                <div class="menu-toggle">☰</div>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="hero">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i> APRENDA IDIOMAS DE FORMA DIVERTIDA
+                </div>
+                <h1>Bem-vindo ao KizunaT!</h1>
+                <p>Descubra novos idiomas, métodos de estudo, cursos recomendados, destinos para imersão cultural e muito mais em nossa plataforma!</p>
+                
+                <div class="image-container">
+                    <img src="imagens/japan_wallpaper.jpg" alt="Cena de anime inspiradora para aprendizado de idiomas">
+                </div>
+                
+                <a href="#" class="cta-button">
+                    Comece Agora <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KizunaT</h3>
+                    <p>Unindo o aprendizado de idiomas com a paixão pela cultura oriental, especialmente animes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="quemsomos.html"><i class="fas fa-chevron-right"></i> Quem Somos</a></li>
+                        <li><a href="contato.html"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Idiomas Oferecidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="ingles.html"><i class="fas fa-chevron-right"></i> Inglês</a></li>
+                        <li><a href="japones.html"><i class="fas fa-chevron-right"></i> Japonês</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="text-center">Matheus Rodrigues de Amorim 2025 &copy; Todos os direitos reservados</p>
+                <p class="text-center">Trabalho acadêmico sem fins lucrativos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu responsivo
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        
+        // Dropdown responsivo
+        const dropdowns = document.querySelectorAll('.dropdown');
+        
+        dropdowns.forEach(dropdown => {
+            dropdown.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    this.classList.toggle('active');
+                }
+            });
+        });
+        
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    document.querySelector('.nav-links').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
